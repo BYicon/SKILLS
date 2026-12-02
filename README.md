@@ -10,6 +10,7 @@
 | [agents-md-optimizer](agents-md-optimizer/SKILL.md) | 审查和局部优化现有项目指令，排查冲突、冗余与加载不生效 |
 | [ui-ux-design](ui-ux-design/SKILL.md) | 以成熟产品完成度统筹 UI、UX 与工程，整页改造先比较构图，并通过实际画面和交互验证 |
 | [grok-code-review](grok-code-review/SKILL.md) | 调用本机 Grok CLI 审核代码并生成报告，由 Codex 核实、修复和复审 |
+| [setup-npm-start](setup-npm-start/SKILL.md) | 在项目根目录配置 npm 指令，分别启动各前端应用和后端服务 |
 
 ## 安装与使用
 
@@ -24,6 +25,7 @@ $project-context-bootstrap 审计当前仓库并初始化项目上下文文档
 $agents-md-optimizer 审查现有项目规则，精简冗余并排查 AGENTS.md 加载问题
 $ui-ux-design 优化当前页面的信息层级和操作流程
 $grok-code-review 审核当前改动，修复确定问题，不确定事项集中询问我
+$setup-npm-start 给当前项目配置根目录 npm 启动指令，让前端和后端服务可以分别启动
 ```
 
 ## 维护约定
