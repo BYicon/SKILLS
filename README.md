@@ -6,7 +6,7 @@
 
 | Skill | 用途 |
 | --- | --- |
-| [deepen-task](deepen-task/SKILL.md) | 澄清模糊需求、讨论方案，最后用一小段正文写清交给 AI 的需求和大致做法 |
+| [deepen-task](deepen-task/SKILL.md) | 澄清模糊需求、讨论方案，最后用简洁的正文写清交给 AI 的需求、方向和关键约束 |
 | [project-context-bootstrap](project-context-bootstrap/SKILL.md) | 审计仓库结构，建立或系统重建 AGENTS.md 和 AI 项目上下文文档体系 |
 | [agents-md-optimizer](agents-md-optimizer/SKILL.md) | 审查和局部优化现有项目指令，排查冲突、冗余与加载不生效 |
 | [ui-ux-design](ui-ux-design/SKILL.md) | 以成熟产品完成度统筹 UI、UX 与工程，整页改造先比较构图，并通过实际画面和交互验证 |

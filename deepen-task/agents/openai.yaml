@@ -1,4 +1,4 @@
 interface:
   display_name: "任务澄清与深化"
-  short_description: "梳理需求和方案，最后用一小段话写清交给 AI 的任务和大致做法"
-  default_prompt: "用 $deepen-task 帮我理清需求和方案，最后给我一小段可以直接发给 AI 的描述。"
+  short_description: "理清需求和方案，用简洁的正文向接手的 AI 交代目标、方向和关键约束"
+  default_prompt: "用 $deepen-task 帮我理清需求和大致方案，最后给我一段可以直接发给 AI 的描述，简洁且保留关键要求。"
