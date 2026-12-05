@@ -6,7 +6,7 @@
 
 | Skill | 用途 |
 | --- | --- |
-| [deepen-task](deepen-task/SKILL.md) | 澄清模糊需求、深化任务提示词，为执行者明确范围、方法与验收依据 |
+| [deepen-task](deepen-task/SKILL.md) | 澄清模糊需求、讨论方案，最后用一小段正文写清交给 AI 的需求和大致做法 |
 | [project-context-bootstrap](project-context-bootstrap/SKILL.md) | 审计仓库结构，建立或系统重建 AGENTS.md 和 AI 项目上下文文档体系 |
 | [agents-md-optimizer](agents-md-optimizer/SKILL.md) | 审查和局部优化现有项目指令，排查冲突、冗余与加载不生效 |
 | [ui-ux-design](ui-ux-design/SKILL.md) | 以成熟产品完成度统筹 UI、UX 与工程，整页改造先比较构图，并通过实际画面和交互验证 |
@@ -22,7 +22,7 @@
 在支持显式调用的 Codex 环境中使用：
 
 ```text
-$deepen-task 帮我梳理这个想法，必要时每次问一个问题，最后给我可执行的任务说明
+$deepen-task 帮我梳理这个想法，最后给我一段可以直接发给 AI 的描述
 $project-context-bootstrap 审计当前仓库并初始化项目上下文文档
 $agents-md-optimizer 审查现有项目规则，精简冗余并排查 AGENTS.md 加载问题
 $ui-ux-design 优化当前页面的信息层级和操作流程
